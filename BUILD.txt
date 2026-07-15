@@ -1,0 +1,45 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    🚕 TAXIFILTER FLUTTER - BUILD APK
+═══════════════════════════════════════════════════════════════════════════════
+
+PRÉREQUIS: Flutter doit être installé
+https://flutter.dev/docs/get-started/install
+
+───────────────────────────────────────────────────────────────────────────────
+⚡ 3 COMMANDES SIMPLE POUR AVOIR L'APK:
+───────────────────────────────────────────────────────────────────────────────
+
+1. flutter pub get
+
+2. flutter build apk --release
+
+3. Attends 5-10 minutes
+
+**L'APK est prêt dans: build/app/outputs/release/app-release.apk**
+
+───────────────────────────────────────────────────────────────────────────────
+📱 APRÈS: INSTALLER SUR ANDROID
+───────────────────────────────────────────────────────────────────────────────
+
+Option 1: Email (PLUS FACILE)
+- Envoie le fichier .apk à ton email
+- Ouvre l'email sur le téléphone
+- Clique le fichier → Installe!
+
+Option 2: Google Drive
+- Upload le .apk sur Drive
+- Télécharge sur le téléphone
+- Clique → Installe!
+
+Option 3: Direct (USB)
+- Branche le téléphone
+- Copie le .apk
+- File Manager → Clique → Installe!
+
+───────────────────────────────────────────────────────────────────────────────
+✅ FAIT!
+───────────────────────────────────────────────────────────────────────────────
+
+C'est ça. 3 commandes. L'app marche garantie.
+
+═══════════════════════════════════════════════════════════════════════════════
